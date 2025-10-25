@@ -8,11 +8,13 @@ const ROOT_URL =
  * @see {@link https://miniapps.farcaster.xyz/docs/guides/publishing}
  */
 export const minikitConfig = {
-  accountAssociation: {
-    header: "",
-    payload: "",
-    signature: ""
-  },
+  {
+  "accountAssociation": {
+    "header": "eyJmaWQiOjI4OTExNywidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDc4OGQ5RTk1QmJENEM4MzYyN2VGRDY2YkVDMTZiODZmNTlGREM4Q2YifQ",
+    "payload": "eyJkb21haW4iOiJuZXctbWluaS1hcHAtcXVpY2tzdGFydDEtc2l4LnZlcmNlbC5hcHAifQ",
+    "signature": "yzTuPu9gLqml1PD0WufDkhTo2xnQTdk4AmDQAEI2cycMFPbWXulupPTFyIyMZj5nVShDZtZSE78w0t8TRhqDUhs="
+  }
+}
   miniapp: {
     version: "1",
     name: "Cubey", 
